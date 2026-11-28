@@ -89,7 +89,7 @@ export default function Checkout() {
           <h1 className="font-display text-4xl font-bold text-av-alloy">Your cart is empty</h1>
           <p className="mt-4 text-av-alloy/60">Add something first, then come back here to check out.</p>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
-            <Link to="/shop" className="inline-flex items-center gap-2 bg-av-gold text-av-deep px-7 py-3.5 rounded-full text-xs uppercase tracking-[0.2em] font-bold hover:brightness-110 transition">
+            <Link to="/shop" className="inline-flex items-center gap-2 bg-av-red text-white cta-glow px-7 py-3.5 rounded-full text-xs uppercase tracking-[0.2em] font-bold hover:brightness-110 transition">
               Shop The Range
             </Link>
             <Link to="/" className="inline-flex items-center gap-2 border-2 border-av-teal text-av-alloy px-7 py-3.5 rounded-full text-xs uppercase tracking-[0.2em] font-semibold hover:border-av-gold hover:text-av-gold transition">
@@ -189,7 +189,7 @@ export default function Checkout() {
               <button
                 type="submit"
                 disabled={submitting}
-                className="mt-6 w-full inline-flex items-center justify-center gap-2 bg-av-gold text-av-deep px-6 py-4 rounded-full text-sm uppercase tracking-[0.2em] font-bold hover:brightness-110 transition disabled:opacity-60"
+                className="mt-6 w-full inline-flex items-center justify-center gap-2 bg-av-red text-white cta-glow px-6 py-4 rounded-full text-sm uppercase tracking-[0.2em] font-bold hover:brightness-110 transition disabled:opacity-60"
               >
                 {submitting ? <><Loader2 className="h-4 w-4 animate-spin" /> Redirecting to payment…</> : "Continue to Payment"}
               </button>

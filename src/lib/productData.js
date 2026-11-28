@@ -4,47 +4,26 @@
 
 import explovexBottle from "@/assets/products/korzavo-explovex.jpg";
 import explovexFacts from "@/assets/products/korzavo-explovex-facts.jpg";
-import korzixBottle from "@/assets/products/korzavo-korzix.jpg";
-import korzixFacts from "@/assets/products/korzavo-korzix-facts.jpg";
-import creatineBottle from "@/assets/products/korzavo-creatine.jpg";
-import creatineFacts from "@/assets/products/korzavo-creatine-facts.jpg";
-import growBottle from "@/assets/products/korzavo-grow.jpg";
-import glycoloadBottle from "@/assets/products/korzavo-glycoload.jpg";
-import stackBottle from "@/assets/products/korzavo-stack.jpg";
+import totalPerformanceStackImage from "@/assets/products/korzavo-total-performance-stack.jpg";
 import nitroxarBottle from "@/assets/products/korzavo-nitroxar.jpg";
 import nitroxarFacts from "@/assets/products/korzavo-nitroxar-facts.jpg";
 import androzarBottle from "@/assets/products/korzavo-androzar.jpg";
 import androzarFacts from "@/assets/products/korzavo-androzar-facts.jpg";
-import dominanceStackImage from "@/assets/products/korzavo-dominance-stack.jpg";
-import alpha24StackImage from "@/assets/products/korzavo-alpha-24-stack.jpg";
 import nightRecovery3Image from "@/assets/products/korzavo-night-recovery-3-bottles.jpg";
-import performanceStackImage from "@/assets/products/korzavo-performance-stack.jpg";
 import nightRecoveryBottle from "@/assets/products/korzavo-night-recovery.jpg";
 import nightRecoveryFacts from "@/assets/products/korzavo-night-recovery-facts.jpg";
 
-// Wide banners used inside the bundle pages.
-import dominanceTwoFormulas from "@/assets/bundles/dominance-two-formulas.jpg";
-import dominanceIngredients from "@/assets/bundles/dominance-ingredients.jpg";
-import bannerAndrozar from "@/assets/bundles/androzar-testosterone-vitality.jpg";
-import bannerNitroxar from "@/assets/bundles/nitroxar-nitric-oxide.jpg";
-import performanceStackBanner from "@/assets/bundles/performance-stack-banner.jpg";
-import bannerNightRecovery from "@/assets/bundles/night-recovery-rest-relax.jpg";
-
 // Ingredient photography used by the "story" sections on product pages.
-import androzarEpimedium from "@/assets/ingredients/androzar-epimedium.jpg";
 import androzarShilajit from "@/assets/ingredients/androzar-shilajit.jpg";
+import androzarEpimedium from "@/assets/ingredients/androzar-epimedium.jpg";
 import androzarPanax from "@/assets/ingredients/androzar-panax-ginseng.jpg";
-import androzarTongkat from "@/assets/ingredients/androzar-tongkat-ali.jpg";
+import androzarVitamins from "@/assets/ingredients/androzar-daily-vitamins.jpg";
+import androzarMinerals from "@/assets/ingredients/androzar-essential-minerals.jpg";
 import nitroxarCitrulline from "@/assets/ingredients/nitroxar-l-citrulline.jpg";
 import nitroxarBeetroot from "@/assets/ingredients/nitroxar-beetroot.jpg";
 import nitroxarZinc from "@/assets/ingredients/nitroxar-zinc.jpg";
 import nitroxarEpimedium from "@/assets/ingredients/nitroxar-epimedium.jpg";
 import nitroxarBlackPepper from "@/assets/ingredients/nitroxar-black-pepper.jpg";
-import korzixOyster from "@/assets/ingredients/korzix-oyster.jpg";
-import korzixMaca from "@/assets/ingredients/korzix-black-maca.jpg";
-import korzixPanax from "@/assets/ingredients/korzix-panax-ginseng.jpg";
-import korzixVitamins from "@/assets/ingredients/korzix-daily-vitamins.jpg";
-import korzixMinerals from "@/assets/ingredients/korzix-essential-minerals.jpg";
 
 // Shape reference (every field used somewhere in the UI):
 // {
@@ -80,228 +59,32 @@ export const PRODUCTS = [
     inStock: true,
     slug: "explovex",
     name: "EXPLOVEX",
+    display_name: "EXPLOVEX™",
     tagline: "Extreme Pre-Workout",
+    headline: "Maximum Pump & Performance",
     description:
-      "A high-intensity pre-workout built for pump, endurance and focus — Raspberry Lemonade flavour, dosed for output that lasts the whole session.",
+      "Extreme pre-workout built for maximum pump and performance — 6,000 mg L-Citrulline, 5,000 mg Creatine Monohydrate and 2,000 mg Taurine, with L-Arginine and caffeine. Orange & Mango flavour.",
     category: "supplement",
     image: explovexBottle,
     supplement_facts_image: explovexFacts,
     price: 69.99,
     benefits: [
+      "Maximum pump & performance",
       "Supports nitric oxide production and blood flow",
-      "Buffers muscular fatigue during high-intensity sets",
-      "Clean, dosed stimulation without the crash",
+      "5,000 mg Creatine Monohydrate in every serving",
+      "Clearly dosed formula in an Orange & Mango flavour",
     ],
-    // Dosages below match the Supplement Facts panel.
     ingredients: [
-      "L-Citrulline — 4500mg",
-      "L-Arginine — 2500mg",
+      "L-Citrulline — 6000mg",
+      "Creatine Monohydrate — 5000mg",
       "Taurine — 2000mg",
-      "L-Theanine — 150mg",
-      "Caffeine Anhydrous — 150mg",
+      "L-Arginine — 1000mg",
+      "Caffeine Anhydrous — 200mg",
     ],
     servings: "20 servings",
-    size: "200g · Raspberry Lemonade",
-    usage: "Mix 1 scoop with water 20–30 minutes before training.",
+    size: "300g · Orange & Mango",
+    usage: "Mix 1 scoop (16 g) with water 20–30 minutes before training.",
     sort_order: 1,
-  },
-  {
-    id: "korzix",
-    inStock: true,
-    slug: "korzix",
-    name: "KORZIX",
-    display_name: "KORZIX™",
-    tagline: "Premium Daily Performance Multi",
-    headline: "Daily nutrition. Everyday ambition.",
-    description:
-      "For men and women who make wellbeing part of their routine. KORZIX brings together 19 vitamins and minerals with Oyster Extract, Black Maca and Panax Ginseng in one daily formula.",
-    meta_description:
-      "KORZIX brings together 19 vitamins and minerals with Oyster Extract, Black Maca and Panax Ginseng in one daily formula for men and women.",
-    long_description: [
-      "Its essential nutrients support normal energy metabolism, immune function and the everyday processes behind muscle and nerve function—while its botanical ingredients bring a tradition of vitality to the blend.",
-      "From busy working days to an active lifestyle, give your daily nutrition the attention it deserves.",
-    ],
-    category: "supplement",
-    image: korzixBottle,
-    supplement_facts_image: korzixFacts,
-    price: 79,
-    benefits: [
-      "19 vitamins and minerals in one daily formula",
-      "Supports normal energy metabolism and immune function",
-      "Supports everyday muscle and nerve function",
-      "Oyster Extract, Black Maca and Panax Ginseng",
-      "For men and women with active lives",
-    ],
-    ingredients: [
-      "19 Vitamins & Minerals (12 vitamins, 7 minerals) — 1 capsule",
-      "Oyster Extract — 1000mg",
-      "Black Maca Extract (10:1) — 1000mg",
-      "Panax Ginseng Extract (20% Ginsenosides) — 300mg",
-    ],
-    servings: "20 servings",
-    size: "6 capsule daily pack · 120 capsules",
-    usage: "Take all 6 capsules together once daily, with food.",
-    allergen: "Contains oyster, a molluscan shellfish.",
-    story: {
-      heading: "19 vitamins & minerals. Three distinctive extracts.",
-      items: [
-        {
-          name: "Oyster Extract",
-          dose: "1,000 mg per serving",
-          image: korzixOyster,
-          headline: "A distinctive marine ingredient",
-          paragraphs: [
-            "Oyster Extract brings a marine origin to KORZIX, complementing its botanical extracts and clearly specified vitamins and minerals.",
-            "Each daily serving provides 1,000 mg of Oyster Extract as one of the formula’s three signature ingredients.",
-            "Together with Black Maca and Panax Ginseng, it gives KORZIX a distinctive identity beyond a conventional multivitamin.",
-          ],
-          tags: "Marine origin • Signature ingredient • Daily formula",
-          note: "Contains oyster, a molluscan shellfish.",
-        },
-        {
-          name: "Black Maca Extract",
-          dose: "1,000 mg per serving | 10:1 Extract",
-          image: korzixMaca,
-          headline: "A tradition of vitality for men and women",
-          paragraphs: [
-            "Native to the Peruvian Andes, maca has been used as a food and traditional botanical for generations.",
-            "Research on specific maca preparations has explored perceived wellbeing and sexual desire in men and women—bringing an everyday-vitality dimension to the conversation around health.",
-            { label: "In the KORZIX formula", text: "Each serving provides 1,000 mg of Black Maca Extract at a 10:1 extraction ratio, complementing the formula’s essential nutrient foundation." },
-            "Whether your priorities include daily wellbeing, intimacy or an active routine, maca brings a distinctive botanical heritage to KORZIX.",
-          ],
-          tags: "Botanical heritage • Vitality research • Everyday wellbeing",
-        },
-        {
-          name: "Panax Ginseng Extract",
-          dose: "300 mg per serving | Standardised to 20% Ginsenosides",
-          image: korzixPanax,
-          headline: "Vitality for life beyond the gym",
-          paragraphs: [
-            "Panax Ginseng has a long tradition of use for vitality, with human research exploring its potential role in general fatigue and wellbeing.",
-            "Its characteristic compounds, called ginsenosides, give this botanical its distinctive identity.",
-            { label: "In the KORZIX formula", text: "Each serving provides 300 mg of Panax Ginseng Extract, standardised to 20% ginsenosides." },
-            "It complements the vitamin and mineral blend, adding a botanical focus on everyday vitality for men and women with busy, active lives.",
-          ],
-          tags: "Traditional vitality • General fatigue research • Standardised extract",
-        },
-        {
-          name: "Daily Vitamins",
-          dose: "12 Vitamins. A Nutritional Foundation.",
-          image: korzixVitamins,
-          headline: "Support the processes behind your day",
-          paragraphs: [
-            "KORZIX combines eight B vitamins with vitamins A, C, D3 and E.",
-            "B vitamins contribute to the normal metabolic processes that allow the body to use nutrients from food. Selected vitamins also support normal nerve function and red blood cell formation.",
-            "Vitamins A, C and D contribute to normal immune function. Vitamin C supports collagen formation, vitamin D supports normal muscle and bone function, and vitamin E contributes to antioxidant protection.",
-            "A nutritional foundation for men and women who value consistent daily care.",
-          ],
-          tags: "Energy metabolism • Immune function • Daily nutrition",
-        },
-        {
-          name: "Essential Minerals",
-          dose: "Seven Minerals. Everyday Roles.",
-          image: korzixMinerals,
-          headline: "Small nutrients. Essential functions.",
-          paragraphs: [
-            "Zinc, magnesium, iodine, selenium, copper, manganese and chromium complete the mineral foundation of KORZIX.",
-            "Magnesium contributes to normal muscle and nerve function and energy metabolism. Zinc supports normal protein synthesis and immune function.",
-            "Iodine contributes to thyroid hormone production, while selenium supports normal thyroid function and antioxidant systems. Copper and manganese participate in essential enzyme processes, and chromium is involved in insulin action and nutrient metabolism.",
-            "Together, these minerals help meet nutritional needs that matter both during daily life and an active routine.",
-          ],
-          tags: "Muscle & nerve function • Nutrient metabolism • Essential nutrition",
-        },
-      ],
-      closing: {
-        heading: "KORZIX™ — Make daily wellbeing part of your routine.",
-        body: "Essential nutrition and distinctive extracts, brought together for men and women with active lives.",
-      },
-    },
-    guarantee: {
-      title: "30-Day Money-Back Guarantee",
-      body: "Try KORZIX with confidence. If you’re not satisfied, contact us within 30 days of receiving your order to request a refund.",
-      note: "Terms and conditions apply.",
-    },
-    disclaimer:
-      "Individual results vary. Follow the final product label. Contains oyster: do not use if allergic to oysters or molluscan shellfish. If pregnant, breastfeeding, taking medication or managing a medical condition, consult a healthcare professional before use.",
-    sort_order: 2,
-  },
-  {
-    id: "creatine",
-    inStock: true,
-    slug: "creatine",
-    name: "CREATINE",
-    tagline: "Creatine + Electrolytes",
-    description:
-      "Creatine and electrolytes for strength, performance and hydration — Raspberry Lemonade flavour, easy to mix any time of day.",
-    category: "supplement",
-    image: creatineBottle,
-    supplement_facts_image: creatineFacts,
-    price: 44.99,
-    benefits: [
-      "Supports strength and power output",
-      "Electrolytes for hydration support",
-      "Simple, effective daily dose",
-    ],
-    ingredients: [
-      "Creatine — 5000mg",
-      "Sodium — 300mg",
-      "Potassium — 200mg",
-    ],
-    servings: "30 servings",
-    size: "250g · Raspberry Lemonade",
-    usage: "Mix 1 scoop with water, any time of day.",
-    sort_order: 3,
-  },
-  {
-    id: "grow",
-    inStock: true,
-    slug: "grow",
-    name: "GROW",
-    tagline: "Premium Protein",
-    description:
-      "A smooth, creamy 25g protein blend designed for easy mixing and real recovery — Chocolate Hazelnut flavour, no compromise.",
-    category: "supplement",
-    image: growBottle,
-    price: 89.99,
-    benefits: [
-      "25g of protein per serving",
-      "Smooth, creamy texture that mixes easily",
-      "Supports post-training muscle recovery",
-    ],
-    ingredients: ["Premium Protein Blend — 25g"],
-    servings: "~33 servings",
-    size: "1kg · Chocolate Hazelnut",
-    usage: "Mix 1–2 scoops with water or milk post-workout.",
-    sort_order: 4,
-  },
-  {
-    id: "glycoload",
-    inStock: true,
-    slug: "glycoload",
-    name: "GLYCOLOAD",
-    tagline: "Fast-Digesting Carbohydrate",
-    description:
-      "A fast-digesting maltodextrin carbohydrate powder for athletes and gym users who need convenient training fuel — Raspberry Lemonade flavour, mixes easily with water, use before, during or after training.",
-    category: "supplement",
-    image: glycoloadBottle,
-    // Launch pricing: selling at 39.99, regular RRP 44.99. The
-    // compare_at_price renders as a struck-through "was" price next to the
-    // live price; remove this field to end the launch offer.
-    price: 39.99,
-    compare_at_price: 44.99,
-    benefits: [
-      "Fast-digesting carbohydrate source",
-      "Helps support muscle glycogen replenishment after exercise",
-      "Provides convenient training fuel",
-      "Suitable before, during or after training",
-      "Easy to mix with water or your favourite sports drink",
-      "Easy way to increase daily carbohydrate intake",
-    ],
-    ingredients: ["Maltodextrin"],
-    servings: "1kg pouch",
-    size: "1kg · Raspberry Lemonade",
-    usage: "Mix the recommended serving with water and shake until fully dissolved. Can be used pre-workout, intra-workout or post-workout. Amount required depends on body weight, training duration and individual carbohydrate needs.",
-    sort_order: 5,
   },
   {
     id: "nitroxar",
@@ -422,38 +205,42 @@ export const PRODUCTS = [
     inStock: true,
     slug: "androzar",
     name: "ANDROZAR",
-    tagline: "Testosterone Complex",
-    headline: "Vitality. Drive. Your next challenge.",
+    tagline: "Built for the Driven",
+    headline: "19 Vitamins & Minerals • 3 Botanical Extracts",
     description:
-      "Your goals go beyond the gym. Feeling engaged in daily life, making time for intimacy and staying committed to training are all part of the same ambition: taking care of yourself.",
+      "ANDROZAR brings a daily foundation of 19 vitamins and minerals together with three standardised botanical extracts — Epimedium, Shilajit and Panax Ginseng — in one daily pack.",
     meta_description:
-      "ANDROZAR brings together four distinctive extracts—Epimedium, Tongkat Ali, Shilajit and Panax Ginseng—in a formula created with men’s vitality and an active lifestyle in mind.",
+      "ANDROZAR — Built for the Driven. A daily pack of 19 vitamins and minerals with Epimedium, Shilajit and Panax Ginseng extracts, each with its amount clearly stated.",
     long_description: [
-      "ANDROZAR brings together four distinctive extracts—Epimedium, Tongkat Ali, Shilajit and Panax Ginseng—in a formula created with men’s vitality and an active lifestyle in mind.",
-      "For men pursuing strength and muscle, it belongs alongside the essentials: purposeful training, quality nutrition and consistent recovery.",
+      "Each daily pack combines a Daily Health Foundation of vitamins and minerals with a Vitality & Performance trio of botanical extracts.",
+      "Created for people who prioritise daily vitality, consistency and an active lifestyle.",
     ],
     category: "supplement",
     image: androzarBottle,
     supplement_facts_image: androzarFacts,
     price: 79,
     benefits: [
-      "Vitality, drive and stamina",
-      "Four distinctive extracts with clearly specified content",
-      "Created with men’s vitality in mind",
-      "Made for an active lifestyle",
+      "19 vitamins and minerals in one daily pack",
+      "Standardised Epimedium, Shilajit and Panax Ginseng extracts",
+      "Daily vitality and an active lifestyle",
+      "Every ingredient and amount clearly stated",
     ],
-    // Names and doses match the Supplement Facts image.
+    // Matches the Supplement Facts image: 5 capsules per serving, 20 servings.
     ingredients: [
+      "Daily Health Foundation: 19 Vitamins & Minerals",
       "Epimedium Extract (10% Icariin) — 1000mg",
-      "Tongkat Ali Extract (100:1) — 500mg",
       "Shilajit Extract (10% Fulvic Acid) — 500mg",
       "Panax Ginseng Extract (20% Ginsenosides) — 300mg",
     ],
-    servings: "15 servings",
-    size: "5 capsules per serving · 75 capsules",
-    usage: "Serving size: 5 capsules. Servings per container: 15.",
+    show_research: true,
+    research_ingredients: ["19 Vitamins & Minerals", "Epimedium Extract", "Shilajit Extract", "Panax Ginseng Extract"],
+    servings: "20 servings",
+    size: "5 capsules per serving · 100 capsules",
+    usage: "Serving size: 5 capsules. Servings per container: 20.",
+    disclaimer:
+      "Individual results vary. Follow the final product label. If pregnant, breastfeeding, taking medication or managing a medical condition, consult a healthcare professional before use.",
     story: {
-      heading: "Four extracts. A clear purpose.",
+      heading: "Inside the daily pack",
       items: [
         {
           name: "Epimedium Extract",
@@ -486,27 +273,45 @@ export const PRODUCTS = [
           image: androzarPanax,
           headline: "Vitality beyond your workout",
           paragraphs: [
-            "An active life involves more than training.",
-            "Panax Ginseng has a long tradition of use for vitality, with research exploring general fatigue and aspects of male sexual wellbeing.",
-            "It adds an everyday-wellbeing dimension to ANDROZAR, complementing the formula’s focus on men’s vitality.",
-            "Each serving provides 300 mg of Panax Ginseng extract, standardised to 20% ginsenosides.",
+            "Panax Ginseng has a long tradition of use for vitality, with human research exploring its potential role in general fatigue and wellbeing.",
+            "Its characteristic compounds, called ginsenosides, give this botanical its distinctive identity.",
+            { label: "In the ANDROZAR formula", text: "Each serving provides 300 mg of Panax Ginseng Extract, standardised to 20% ginsenosides." },
+            "It complements the vitamin and mineral foundation, adding a botanical focus on everyday vitality for people with busy, active lives.",
           ],
-          tags: "Traditional vitality • Everyday wellbeing • Defined extract content",
+          tags: "Traditional vitality • General fatigue research • Standardised extract",
         },
         {
-          name: "Tongkat Ali Extract",
-          dose: "500 mg per serving | 100:1 Extract",
-          image: androzarTongkat,
-          headline: "Men’s vitality, with an active mindset",
+          name: "Daily Vitamins",
+          dose: "12 Vitamins. A Nutritional Foundation.",
+          image: androzarVitamins,
+          headline: "Support the processes behind your day",
           paragraphs: [
-            "Tongkat Ali brings a Southeast Asian tradition of male vitality to ANDROZAR.",
-            "Also known as Eurycoma longifolia, this botanical has attracted human research into testosterone and male wellbeing using specific extracts.",
-            "Its place in ANDROZAR reflects a focus on men who care about their wellbeing and take their physical goals seriously—from daily activity to consistent resistance training.",
-            "Each serving provides 500 mg of Tongkat Ali extract.",
+            "ANDROZAR combines eight B vitamins with vitamins A, C, D3 and E.",
+            "B vitamins contribute to the normal metabolic processes that allow the body to use nutrients from food. Selected vitamins also support normal nerve function and red blood cell formation.",
+            "Vitamins A, C and D contribute to normal immune function. Vitamin C supports collagen formation, vitamin D supports normal muscle and bone function, and vitamin E contributes to antioxidant protection.",
+            "A nutritional foundation for people who value consistent daily care.",
           ],
-          tags: "Male wellbeing • Botanical heritage • Active living",
+          tags: "Energy metabolism • Immune function • Daily nutrition",
+        },
+        {
+          name: "Essential Minerals",
+          dose: "Seven Minerals. Everyday Roles.",
+          image: androzarMinerals,
+          headline: "Small nutrients. Essential functions.",
+          paragraphs: [
+            "Zinc, magnesium, iodine, selenium, copper, manganese and chromium complete the mineral foundation of ANDROZAR.",
+            "Magnesium contributes to normal muscle and nerve function and energy metabolism. Zinc supports normal protein synthesis and immune function.",
+            "Iodine contributes to thyroid hormone production, while selenium supports normal thyroid function and antioxidant systems. Copper and manganese participate in essential enzyme processes, and chromium is involved in insulin action and nutrient metabolism.",
+            "Together, these minerals help meet nutritional needs that matter both during daily life and an active routine.",
+          ],
+          tags: "Muscle & nerve function • Nutrient metabolism • Essential nutrition",
         },
       ],
+      closing: {
+        heading: "ANDROZAR — Built for the driven.",
+        body: "One daily pack. Vitamins, minerals and three standardised botanical extracts.",
+        cta: "Add ANDROZAR to Cart",
+      },
     },
     sort_order: 7,
   },
@@ -515,9 +320,9 @@ export const PRODUCTS = [
     inStock: true,
     slug: "night-recovery",
     name: "NIGHT RECOVERY",
-    tagline: "Sleep & Recovery Formula",
+    tagline: "Evening Relaxation Formula",
     description:
-      "A comprehensive nighttime formula created to support relaxation, restful sleep and overnight recovery — fully disclosed, no proprietary blends.",
+      "An Orange Mango evening relaxation powder — magnesium glycinate, valerian root, passionflower, L-tryptophan and L-theanine — created to support relaxation and your nighttime wind-down.",
     category: "supplement",
     image: nightRecoveryBottle,
     supplement_facts_image: nightRecoveryFacts,
@@ -530,123 +335,25 @@ export const PRODUCTS = [
       "Helps reduce feelings of everyday tension",
     ],
     ingredients: [
-      "Magnesium — 335mg",
+      "Magnesium (as Magnesium Glycinate) — 400mg",
       "Valerian Root Extract — 400mg",
       "Passionflower Extract — 300mg",
       "L-Tryptophan — 300mg",
+      "L-Theanine — 200mg",
     ],
-    servings: "15 servings",
-    size: "90 Capsules",
-    usage: "Take 6 capsules with water approximately 30–60 minutes before bedtime.",
+    servings: "30 servings",
+    size: "150g · Orange Mango",
+    usage: "Serving size: 5 g. Servings per container: 30.",
     sort_order: 8,
-  },
-  {
-    id: "complete-stack",
-    inStock: true,
-    slug: "complete-stack",
-    name: "The Complete Stack",
-    tagline: "Complete Performance System",
-    description:
-      "EXPLOVEX, KORZIX, CREATINE, GROW and GLYCOLOAD together as a complete performance system. Build. Fuel. Perform.",
-    category: "stack",
-    image: stackBottle,
-    price: 259.99,
-    sort_order: 9,
-  },
-  {
-    id: "dominance-stack",
-    inStock: true,
-    slug: "dominance-stack",
-    name: "DOMINANCE STACK",
-    tagline: "NITROXAR™ + ANDROZAR",
-    headline: "Two formulas. One focused routine.",
-    description:
-      "Bring circulation-focused ingredients and traditional vitality botanicals into one thoughtfully selected bundle.",
-    long_description: [
-      "NITROXAR features L-Citrulline, Beetroot Extract, Epimedium, Zinc and Black Pepper Extract.",
-      "ANDROZAR brings together Epimedium, Tongkat Ali, Shilajit and Panax Ginseng.",
-      "Two distinct ingredient profiles, connecting your interest in training with your commitment to everyday wellbeing.",
-    ],
-    category: "stack",
-    image: dominanceStackImage,
-    price: 104,
-    includes: [
-      { id: "nitroxar", quantity: 1 },
-      { id: "androzar", quantity: 1 },
-    ],
-    story: {
-      eyebrow: "Inside the Stack",
-      heading: "Inside the Dominance Stack",
-      numbered: false,
-      items: [
-        {
-          wide: true,
-          image: dominanceTwoFormulas,
-          alt: "Two formulas. One focused routine. NITROXAR plus ANDROZAR.",
-        },
-        {
-          wide: true,
-          name: "The Circulation Connection",
-          image: dominanceIngredients,
-          alt: "L-Citrulline and Beetroot, Tongkat Ali and Shilajit, and Panax Ginseng",
-          paragraphs: [
-            "Your working muscles rely on blood flow to deliver oxygen and nutrients.",
-            "L-Citrulline participates in the body’s arginine and nitric-oxide pathways. Nitric oxide helps blood vessels relax—a connection that makes citrulline an ingredient of interest in sports nutrition.",
-            "NITROXAR provides 3,600 mg of L-Citrulline per serving alongside Beetroot Extract and essential zinc.",
-          ],
-          tags: "Circulation science • Active living • Mineral nutrition",
-        },
-        {
-          wide: true,
-          name: "The Vitality Connection",
-          paragraphs: [
-            "An active routine goes beyond the workout.",
-            "ANDROZAR combines Tongkat Ali, Shilajit, Panax Ginseng and Epimedium—ingredients with a history of use in traditional vitality preparations.",
-            "Paired with NITROXAR, the bundle offers a broader selection of ingredients for customers interested in both circulation-focused nutrition and botanical vitality.",
-            "Build your routine around purposeful training, balanced nutrition and quality sleep.",
-          ],
-          tags: "Traditional botanicals • Everyday wellbeing • A focused routine",
-        },
-      ],
-    },
-    sort_order: 11,
-  },
-  {
-    id: "alpha-24-stack",
-    inStock: true,
-    slug: "alpha-24-stack",
-    name: "ALPHA 24 STACK",
-    tagline: "Own your day. Prioritise your night.",
-    description:
-      "Own your day. Prioritise your night. Choose the NITROXAR, ANDROZAR and NIGHT RECOVERY bundle to bring your daytime goals and evening wind-down into one focused routine.",
-    category: "stack",
-    image: alpha24StackImage,
-    price: 129,
-    includes: [
-      { id: "nitroxar", quantity: 1 },
-      { id: "androzar", quantity: 1 },
-      { id: "night-recovery", quantity: 1 },
-    ],
-    story: {
-      eyebrow: "Inside the Stack",
-      heading: "What’s in the stack",
-      numbered: false,
-      items: [
-        { wide: true, name: "ANDROZAR", image: bannerAndrozar, alt: "Testosterone & Men’s Vitality — ANDROZAR", href: "/product/androzar", cta: "View ANDROZAR" },
-        { wide: true, name: "NITROXAR", image: bannerNitroxar, alt: "Nitric Oxide & Blood Flow — NITROXAR", href: "/product/nitroxar", cta: "View NITROXAR" },
-        { wide: true, name: "NIGHT RECOVERY", image: bannerNightRecovery, alt: "Rest. Relax. Recover. — NIGHT RECOVERY", href: "/product/night-recovery", cta: "View NIGHT RECOVERY" },
-      ],
-    },
-    sort_order: 12,
   },
   {
     id: "night-recovery-3-bottles",
     inStock: true,
     slug: "night-recovery-3-bottles",
-    name: "NIGHT RECOVERY — 3 BOTTLES",
-    tagline: "Sleep & Recovery Formula · 3 Bottles",
+    name: "NIGHT RECOVERY — 3 PACK",
+    tagline: "Evening Relaxation Formula · 3 Pack",
     description:
-      "Make rest part of your nightly routine. Choose the 3-bottle bundle and use NIGHT RECOVERY as directed to complement your evening wind-down.",
+      "Make rest part of your nightly routine. Choose the 3-pack and use NIGHT RECOVERY as directed to complement your evening wind-down.",
     category: "stack",
     image: nightRecovery3Image,
     supplement_facts_image: nightRecoveryFacts,
@@ -654,51 +361,44 @@ export const PRODUCTS = [
     includes: [{ id: "night-recovery", quantity: 3 }],
     // Same formula as the single bottle (see the NIGHT RECOVERY entry).
     ingredients: [
-      "Magnesium — 335mg",
+      "Magnesium (as Magnesium Glycinate) — 400mg",
       "Valerian Root Extract — 400mg",
       "Passionflower Extract — 300mg",
       "L-Tryptophan — 300mg",
+      "L-Theanine — 200mg",
     ],
-    servings: "15 servings per bottle",
-    size: "3 bottles · 90 capsules each",
-    usage: "Take 6 capsules with water approximately 30–60 minutes before bedtime.",
+    servings: "30 servings per tub",
+    size: "3 tubs · 150g each · Orange Mango",
+    usage: "Serving size: 5 g. Servings per container: 30.",
     sort_order: 13,
   },
   {
-    id: "performance-stack",
+    id: "total-performance-stack",
     inStock: true,
-    slug: "performance-stack",
-    name: "PERFORMANCE STACK",
-    tagline: "EXPLOVEX + CREATINE",
-    headline: "Power your next level.",
+    slug: "total-performance-stack",
+    name: "TOTAL PERFORMANCE STACK",
+    tagline: "EXPLOVEX + ANDROZAR + NIGHT RECOVERY",
+    headline: "Energy. Performance. Recovery.",
     description:
-      "Support your training goals with a powerful pairing of EXPLOVEX Pre-Workout and Creatine + Electrolytes—in refreshing Raspberry Lemonade.",
+      "EXPLOVEX, ANDROZAR and NIGHT RECOVERY together — a pre-workout, a daily vitality pack and an evening relaxation formula in one stack for your whole day. Save 15% compared with buying the three products separately.",
     category: "stack",
-    image: performanceStackImage,
-    price: 94,
+    image: totalPerformanceStackImage,
+    // 15% off the combined price of the three products:
+    // EXPLOVEX (69.99) + ANDROZAR (79) + NIGHT RECOVERY (79) = 227.99
+    // 227.99 x 0.85 = 193.79 (rounded to the cent). The "Save $x" badge is
+    // calculated from this by stackSaving() in lib/pricing.js.
+    price: 193.79,
     includes: [
       { id: "explovex", quantity: 1 },
-      { id: "creatine", quantity: 1 },
+      { id: "androzar", quantity: 1 },
+      { id: "night-recovery", quantity: 1 },
     ],
     benefits: [
-      "Pump & Performance — Support your muscle pump and get ready for demanding training sessions.",
-      "Strength & Power — Support strength and repeated high-intensity performance with consistent daily creatine use.",
-      "Hydration Support — Added electrolytes complement your hydration routine during training.",
-      "Built for Progress — Pair your stack with consistent training, balanced nutrition, and recovery to work towards your goals.",
+      "Pump & performance before training with EXPLOVEX",
+      "A daily foundation of vitamins, minerals and botanical extracts with ANDROZAR",
+      "Evening relaxation to close the day with NIGHT RECOVERY",
     ],
-    closing_line: "Two products. One goal. Your next level.",
-    story: {
-      eyebrow: "Inside the Stack",
-      heading: "EXPLOVEX + CREATINE",
-      numbered: false,
-      items: [
-        {
-          wide: true,
-          image: performanceStackBanner,
-          alt: "Power your next level. EXPLOVEX plus CREATINE — the Performance Stack.",
-        },
-      ],
-    },
-    sort_order: 10,
+    closing_line: "Energy. Performance. Recovery.",
+    sort_order: 14,
   },
 ];

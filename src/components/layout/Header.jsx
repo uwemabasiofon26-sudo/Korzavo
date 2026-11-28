@@ -3,6 +3,7 @@ import { Link, useLocation } from "react-router-dom";
 import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
 import { Menu, X, ShoppingBag, ChevronDown, Plus, Minus } from "lucide-react";
 import Logo from "@/components/Logo";
+import AnnouncementBar from "@/components/AnnouncementBar";
 import { NAV_LINKS, formatNZD } from "@/lib/brand";
 import { useCart } from "@/context/CartContext";
 import { useProducts } from "@/hooks/useProducts";
@@ -48,6 +49,7 @@ export default function Header() {
           scrolled ? "bg-av-deep/85 backdrop-blur-xl border-b border-av-teal/40" : "bg-transparent"
         )}
       >
+        <AnnouncementBar collapsed={scrolled} />
         <div className="mx-auto max-w-[1400px] px-5 md:px-10 h-16 md:h-20 flex items-center justify-between">
           <Link to="/" className="z-50">
             <Logo />
@@ -137,7 +139,7 @@ export default function Header() {
                     className="absolute inset-0 rounded-full bg-av-gold/30 motion-safe:animate-ping"
                     style={{ animationDelay: "0.6s" }}
                   />
-                  <span aria-hidden="true" className="absolute inset-1 rounded-full bg-av-gold/20 shadow-[0_0_18px_4px_rgba(240,222,190,0.55)]" />
+                  <span aria-hidden="true" className="absolute inset-1 rounded-full bg-av-gold/20 shadow-[0_0_18px_4px_rgba(53,214,255,0.55)]" />
                 </>
               )}
               {/* Pop: replays on every add (key changes with addedTick) */}

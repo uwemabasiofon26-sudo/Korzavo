@@ -11,35 +11,19 @@ import { cn } from "@/lib/utils";
 // only shown when the bundle really is cheaper than buying the parts.
 const BUNDLES = [
   {
-    id: "dominance-stack",
-    kicker: "NITROXAR™ + ANDROZAR",
-    hook: "Two formulas. One focused routine.",
+    id: "total-performance-stack",
+    kicker: "EXPLOVEX + ANDROZAR + NIGHT RECOVERY",
+    hook: "Energy. Performance. Recovery.",
     teaser:
-      "Circulation-focused ingredients on one side, traditional vitality botanicals on the other. Two distinct profiles, thoughtfully paired for people who train with purpose and care about everyday wellbeing.",
-    cta: "Unlock the Dominance Stack",
-  },
-  {
-    id: "alpha-24-stack",
-    kicker: "NITROXAR + ANDROZAR + NIGHT RECOVERY",
-    hook: "Own your day. Prioritise your night.",
-    teaser:
-      "Your daytime goals and your evening wind-down, together in one routine. Three formulas built around the full 24 hours.",
-    cta: "Build your Alpha 24 routine",
-  },
-  {
-    id: "performance-stack",
-    kicker: "EXPLOVEX + CREATINE",
-    hook: "Power your next level.",
-    teaser:
-      "Pre-workout meets creatine and electrolytes — a powerful pairing for demanding sessions, in refreshing Raspberry Lemonade. Two products. One goal.",
-    cta: "Shop the Performance Stack",
+      "A pre-workout for pump and performance, a daily pack for vitality, and an evening formula to wind down — three formulas that cover your whole day.",
+    cta: "Shop the Total Performance Stack",
   },
   {
     id: "night-recovery-3-bottles",
     kicker: "NIGHT RECOVERY × 3",
     hook: "Make rest part of your routine.",
     teaser:
-      "Turn the evening wind-down into a habit you don’t run out of. Three bottles of NIGHT RECOVERY, ready for the nights ahead.",
+      "Turn the evening wind-down into a habit you don’t run out of. Three tubs of NIGHT RECOVERY in Orange Mango, ready for the nights ahead.",
     cta: "Stock up on Night Recovery",
   },
 ];
@@ -73,7 +57,7 @@ export default function BundleShowcase({ className }) {
             Pair up. Level up.
           </h2>
           <p className="mt-4 md:mt-5 text-av-alloy/70 leading-relaxed text-sm md:text-base">
-            Four curated routines, each one a single click away from your cart.
+            Two curated routines, each one a single click away from your cart. Save 15% on the Total Performance Stack.
           </p>
         </ScrollReveal>
 
@@ -124,7 +108,7 @@ export default function BundleShowcase({ className }) {
 
                   <Link
                     to={href}
-                    className="mt-6 md:mt-8 inline-flex items-center gap-2 bg-av-gold text-av-deep px-6 md:px-7 py-3 md:py-3.5 rounded-full text-[11px] md:text-xs uppercase tracking-[0.2em] font-bold hover:brightness-110 transition"
+                    className="mt-6 md:mt-8 inline-flex items-center gap-2 bg-av-red text-white cta-glow px-6 md:px-7 py-3 md:py-3.5 rounded-full text-[11px] md:text-xs uppercase tracking-[0.2em] font-bold hover:brightness-110 transition"
                   >
                     {r.cta} <ArrowUpRight className="h-4 w-4" />
                   </Link>

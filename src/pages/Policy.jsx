@@ -8,11 +8,11 @@ import { useSEO } from "@/hooks/useSEO";
 const SECTIONS = [
   {
     title: "Shipping & Delivery",
-    body: "We currently ship within New Zealand. Orders are dispatched within 1–2 business days. Standard delivery takes 2–5 business days. Free shipping is offered on orders over $100 NZD. Shipping fees for orders under that threshold are calculated at checkout.",
+    body: "We currently ship within New Zealand. Orders are dispatched within 1–2 business days. Standard delivery takes 2–5 business days. Free shipping is offered on orders over $100 NZD. Shipping fees for orders under that threshold are calculated at checkout. For shipping and delivery enquiries, our shipping partner can be reached at sales@edh.nz.",
   },
   {
     title: "Returns & Refunds",
-    body: "Unopened supplements may be returned within 30 days of delivery for a full refund, excluding return shipping. To initiate a return, email our support team at support@korzavo.com with your order number. Refunds are processed within 5 business days of receiving the returned items.",
+    body: "Unopened supplements may be returned within 30 days of delivery for a full refund, excluding return shipping. To initiate a return, email our support team at info@korzavo.com with your order number. Refunds are processed within 5 business days of receiving the returned items.",
   },
   {
     title: "Privacy Policy",
@@ -81,7 +81,7 @@ export default function Policy() {
           <p className="text-av-alloy/60">
             Questions about these policies?{" "}
             <Link to="/contact" className="text-av-gold underline underline-offset-4 hover:text-av-alloy">Contact us</Link>
-            {" "}— info@korzavo.com for general enquiries, support@korzavo.com for customer service.
+            {" "}— email info@korzavo.com for general enquiries and customer support.
           </p>
         </ScrollReveal>
       </section>

@@ -51,20 +51,20 @@ export const INGREDIENT_RESEARCH = {
     note: "Panax ginseng ginsenosides modulate the HPA axis and nitric oxide pathways. Supplementation is associated with reduced fatigue and improved subjective vitality in controlled studies.",
     ref: "Kim et al., J Ginseng Res. 2013.",
   },
-  "premium protein blend": {
-    name: "Premium Protein Blend",
-    note: "Supplementing with ~20–40 g of high-quality protein post-exercise supports muscle protein synthesis. The International Society of Sports Nutrition recommends 1.4–2.0 g/kg/day for athletes.",
-    ref: "Jäger et al., J Int Soc Sports Nutr. 2017.",
+  "creatine monohydrate": {
+    name: "Creatine Monohydrate",
+    note: "Creatine monohydrate is one of the most extensively studied sports supplements. Daily supplementation is shown to support strength, power output and training adaptations, particularly when combined with resistance training.",
+    ref: "Kreider et al., J Int Soc Sports Nutr. 2017 (ISSN position stand on creatine supplementation).",
+  },
+  "shilajit extract": {
+    name: "Shilajit Extract",
+    note: "Shilajit is a mineral-organic substance used in Ayurvedic tradition. Purified shilajit has been studied in small human trials for male hormonal wellbeing and for maintaining muscular strength during fatiguing exercise; more research is needed.",
+    ref: "Pandit et al., Andrologia. 2016; Keller et al., J Int Soc Sports Nutr. 2019.",
   },
   "l-theanine": {
     name: "L-Theanine",
     note: "L-Theanine is an amino acid found in tea leaves, commonly paired with caffeine in pre-workout formulas. Research suggests the combination supports focus and attention while smoothing out the jittery edge of stimulants alone.",
     ref: "Haskell et al., Biol Psychol. 2008 (L-theanine and caffeine combination on cognition).",
-  },
-  "maltodextrin": {
-    name: "Maltodextrin",
-    note: "Maltodextrin is a fast-digesting carbohydrate derived from starch. It empties from the stomach quickly and is readily absorbed, making it a practical fuel source around training and a common choice for supporting muscle glycogen replenishment after exercise.",
-    ref: "Burke et al., J Sports Sci. 2011 (carbohydrates for training and competition).",
   },
   "oyster extract": {
     name: "Oyster Extract",
@@ -116,7 +116,7 @@ export const INGREDIENT_RESEARCH = {
 // Vitamins / minerals shown as a grouped system line — matched loosely.
 export const VITAMIN_RESEARCH = {
   name: "Vitamins & Minerals",
-  note: "A complete multivitamin and mineral foundation supports micronutrient status for energy metabolism (B-vitamins), immune function (vitamins C, D, zinc) and bone health (vitamin D, calcium), particularly under elevated training load.",
+  note: "A complete multivitamin and mineral foundation supports micronutrient status for energy metabolism (B-vitamins), immune function (vitamins C, D, zinc) and muscle and bone function (vitamin D), particularly under elevated training load.",
   ref: "Peeling et al., Int J Sport Nutr Exerc Metab. 2018.",
 };
 

@@ -16,7 +16,7 @@ const FILTERS = [
 export default function Shop() {
   useSEO({
     title: "Shop Supplements & Performance Nutrition",
-    description: "Shop the full Korzavo range — pre-workout, creatine, protein, daily performance and recovery supplements. Fully disclosed formulas, no proprietary blends.",
+    description: "Shop the full Korzavo range — pre-workout, vitality, daily performance and recovery supplements. Clearly labelled formulas.",
     path: "/shop",
   });
 
@@ -40,7 +40,7 @@ export default function Shop() {
             Shop
           </h1>
           <p className="mt-4 text-av-alloy/60 max-w-xl">
-            Performance nutrition, built for people who train with purpose. Buy individually, or grab the complete stack and save.
+            Performance nutrition, built for people who train with purpose. Buy individually, or pick a stack and save.
           </p>
         </ScrollReveal>
 
@@ -52,7 +52,7 @@ export default function Shop() {
               className={cn(
                 "px-5 py-2 rounded-full text-xs uppercase tracking-[0.2em] font-semibold border transition-all",
                 active === f.key
-                  ? "bg-av-gold text-av-deep border-av-gold"
+                  ? "bg-av-red text-white cta-glow border-av-gold"
                   : "border-av-teal text-av-alloy/70 hover:border-av-gold hover:text-av-gold"
               )}
             >
