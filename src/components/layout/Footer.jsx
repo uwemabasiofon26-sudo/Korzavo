@@ -42,7 +42,7 @@ export default function Footer() {
       <div className="mx-auto max-w-[1400px] px-5 md:px-10 py-16 md:py-24">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-10">
           <div className="col-span-2 md:col-span-1">
-            <Logo />
+            <Logo variant="full" />
             <p className="mt-5 text-sm text-av-alloy/60 leading-relaxed max-w-xs">
               Premium performance nutrition and supplements. Built for people who train with purpose.
             </p>

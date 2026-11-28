@@ -16,11 +16,11 @@ const FAQS = [
   },
   {
     q: "What stacks does Korzavo offer?",
-    a: "We offer ready-made stacks that cost less than buying the products separately: the Performance Stack (EXPLOVEX + CREATINE), the Dominance Stack (NITROXAR + ANDROZAR), the Alpha 24 Stack (NITROXAR + ANDROZAR + NIGHT RECOVERY) and NIGHT RECOVERY in a 3-bottle pack. You can also build your own on The Stack page.",
+    a: "We offer ready-made stacks that cost less than buying the products separately: the Total Performance Stack (EXPLOVEX + ANDROZAR + NIGHT RECOVERY), which saves you 15%, and NIGHT RECOVERY in a 3-pack. You can also build your own on The Stack page.",
   },
   {
     q: "How should I use EXPLOVEX?",
-    a: "Mix 1 scoop (15 g) with water 20–30 minutes before training. Do not exceed one serving per day.",
+    a: "Mix 1 scoop (16 g) with water 20–30 minutes before training. Do not exceed one serving per day.",
   },
 ];
 

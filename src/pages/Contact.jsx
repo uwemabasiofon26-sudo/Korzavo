@@ -1,7 +1,7 @@
 import { useState } from "react";
-import { Mail, LifeBuoy, MapPin, MessageSquare } from "lucide-react";
+import { Mail, MapPin, MessageSquare, Truck } from "lucide-react";
 import ScrollReveal from "@/components/ScrollReveal";
-import { CURRENCY, EMAIL_GENERAL, EMAIL_SUPPORT } from "@/lib/brand";
+import { CURRENCY, EMAIL_GENERAL, EMAIL_SHIPPING } from "@/lib/brand";
 import { useSEO } from "@/hooks/useSEO";
 
 export default function Contact() {
@@ -30,15 +30,15 @@ export default function Contact() {
             Talk to the performance team.
           </h1>
           <p className="mt-4 md:mt-5 text-sm md:text-base text-av-alloy/70 max-w-xl">
-            Questions about products or your order? We're here to help. Use {EMAIL_GENERAL} for general enquiries and {EMAIL_SUPPORT} for customer service.
+            Questions about products or your order? We're here to help. Email {EMAIL_GENERAL} for general enquiries and customer support, or {EMAIL_SHIPPING} for shipping and delivery.
           </p>
         </ScrollReveal>
 
         {/* Info cards */}
         <div className="mt-10 md:mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-px bg-av-teal/30 border border-av-teal/30">
           {[
-            { icon: Mail, label: "General Enquiries", value: EMAIL_GENERAL, href: `mailto:${EMAIL_GENERAL}` },
-            { icon: LifeBuoy, label: "Customer Service", value: EMAIL_SUPPORT, href: `mailto:${EMAIL_SUPPORT}` },
+            { icon: Mail, label: "Enquiries & Customer Support", value: EMAIL_GENERAL, href: `mailto:${EMAIL_GENERAL}` },
+            { icon: Truck, label: "Shipping Enquiries", value: EMAIL_SHIPPING, href: `mailto:${EMAIL_SHIPPING}` },
             { icon: MapPin, label: "Location", value: "Auckland, New Zealand" },
             { icon: MessageSquare, label: "Hours", value: "Mon–Fri · 9am–5pm NZST" },
           ].map((c, i) => (
@@ -78,7 +78,7 @@ export default function Contact() {
                     className="w-full bg-transparent border border-av-teal rounded px-4 py-3 text-sm text-av-alloy placeholder:text-av-alloy/40 focus:border-av-gold outline-none transition resize-none"
                   />
                 </div>
-                <button type="submit" className="w-full sm:w-auto bg-av-gold text-av-deep px-8 py-3.5 rounded-full text-xs uppercase tracking-[0.2em] font-bold hover:brightness-110 transition">
+                <button type="submit" className="w-full sm:w-auto bg-av-red text-white cta-glow px-8 py-3.5 rounded-full text-xs uppercase tracking-[0.2em] font-bold hover:brightness-110 transition">
                   Send Message
                 </button>
               </form>

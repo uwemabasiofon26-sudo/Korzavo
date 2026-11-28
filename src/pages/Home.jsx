@@ -1,7 +1,8 @@
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { useEffect, useRef } from "react";
-import { ArrowUpRight, Plus, Star } from "lucide-react";
+import { ArrowUpRight, Plus } from "lucide-react";
+import { perServing } from "@/lib/pricing";
 import { Image } from "@/components/ui/image";
 import { useProducts } from "@/hooks/useProducts";
 import { formatNZD } from "@/lib/brand";
@@ -10,6 +11,7 @@ import ScrollReveal from "@/components/ScrollReveal";
 import ParallaxText from "@/components/ParallaxText";
 import ReviewCarousel from "@/components/ReviewCarousel";
 import BundleShowcase from "@/components/BundleShowcase";
+import TrustStrip from "@/components/TrustStrip";
 import { useSEO } from "@/hooks/useSEO";
 import heroVideoMp4 from "@/assets/video/hero.mp4";
 import heroVideoWebm from "@/assets/video/hero.webm";
@@ -23,23 +25,10 @@ const WHY = [
   { t: "Built for consistency", d: "Designed to support long-term progress, not a single hype cycle." },
 ];
 
-function Rating({ value = 4.9, count = 128, className }) {
-  return (
-    <div className={cn("flex items-center gap-1.5 text-[11px] text-av-alloy/80", className)}>
-      <div className="flex text-av-gold">
-        {Array.from({ length: 5 }).map((_, i) => (
-          <Star key={i} className="h-3 w-3 fill-av-gold text-av-gold" />
-        ))}
-      </div>
-      <span>{value} ({count})</span>
-    </div>
-  );
-}
-
 export default function Home() {
   useSEO({
     title: "Performance Nutrition & Supplements",
-    description: "Korzavo is a performance nutrition and supplement brand. Clearly labelled pre-workout, creatine, daily performance and recovery formulas.",
+    description: "Korzavo is a performance nutrition and supplement brand. Clearly labelled pre-workout, vitality, daily performance and recovery formulas.",
     path: "/",
   });
 
@@ -114,8 +103,9 @@ export default function Home() {
               Fuel Your Strength.<br />
               <span className="text-av-gold">Elevate Your Performance.</span>
             </h1>
+            <p className="mt-4 text-[11px] md:text-sm uppercase tracking-[0.35em] text-av-alloy/60">Built for strength. Driven by purpose.</p>
             <div className="mt-6 md:mt-8 flex flex-wrap items-center justify-center gap-3">
-              <Link to="/shop" className="group inline-flex items-center gap-2 bg-av-gold text-av-deep px-6 md:px-7 py-3 md:py-3.5 rounded-full text-[11px] md:text-xs uppercase tracking-[0.2em] font-bold hover:brightness-110 transition">
+              <Link to="/shop" className="group inline-flex items-center gap-2 bg-av-red text-white cta-glow px-6 md:px-7 py-3 md:py-3.5 rounded-full text-[11px] md:text-xs uppercase tracking-[0.2em] font-bold hover:brightness-110 transition">
                 Shop The Range <ArrowUpRight className="h-4 w-4 transition group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </Link>
               <Link to="/stack" className="inline-flex items-center gap-2 border-2 border-av-teal text-av-alloy px-6 md:px-7 py-3 md:py-3.5 rounded-full text-[11px] md:text-xs uppercase tracking-[0.2em] font-semibold hover:border-av-gold hover:text-av-gold transition">
@@ -125,6 +115,8 @@ export default function Home() {
           </div>
         </motion.div>
       </section>
+
+      <TrustStrip />
 
       {/* RANGE */}
       <section className="relative py-10 md:py-16">
@@ -156,7 +148,9 @@ export default function Home() {
                   {p.inStock === false ? (
                     <p className="mt-1 text-[11px] uppercase tracking-[0.15em] text-av-alloy/50">Out of Stock</p>
                   ) : (
-                    <Rating className="mt-1" />
+                    perServing(p) && (
+                      <p className="mt-1 text-[11px] text-av-alloy/60">≈ {formatNZD(perServing(p))} per serving</p>
+                    )
                   )}
                 </div>
               </ScrollReveal>
@@ -196,7 +190,7 @@ export default function Home() {
                 <p className="text-sm text-av-alloy/60 leading-relaxed">{w.d}</p>
               </ScrollReveal>
             ))}
-            <ScrollReveal delay={0.18} className="bg-av-gold text-av-deep p-6 md:p-10 flex flex-col justify-between">
+            <ScrollReveal delay={0.18} className="bg-av-red text-white cta-glow p-6 md:p-10 flex flex-col justify-between">
               <Plus className="h-8 w-8" />
               <div>
                 <h3 className="font-display text-xl md:text-2xl font-bold mt-6">Build Your Performance System</h3>
@@ -227,7 +221,7 @@ export default function Home() {
           <p className="mt-4 text-av-alloy/60 max-w-xl mx-auto text-sm md:text-base">
             Build your performance system and fuel your training with purpose.
           </p>
-          <Link to="/shop" className="mt-6 md:mt-8 inline-flex items-center gap-2 bg-av-gold text-av-deep px-7 py-3.5 rounded-full text-xs uppercase tracking-[0.2em] font-bold hover:brightness-110 transition">
+          <Link to="/shop" className="mt-6 md:mt-8 inline-flex items-center gap-2 bg-av-red text-white cta-glow px-7 py-3.5 rounded-full text-xs uppercase tracking-[0.2em] font-bold hover:brightness-110 transition">
             Shop The Range <ArrowUpRight className="h-4 w-4" />
           </Link>
         </ScrollReveal>

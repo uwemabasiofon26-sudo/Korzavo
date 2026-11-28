@@ -50,7 +50,7 @@ export default function StackLanding({ product, all, onAdd, added }) {
         type="button"
         onClick={onAdd}
         className={cn(
-          "inline-flex items-center justify-center gap-2 bg-av-gold text-av-deep px-8 py-4 rounded-full text-sm uppercase tracking-[0.2em] font-bold hover:brightness-110 transition",
+          "inline-flex items-center justify-center gap-2 bg-av-red text-white cta-glow px-8 py-4 rounded-full text-sm uppercase tracking-[0.2em] font-bold hover:brightness-110 transition",
           className
         )}
       >

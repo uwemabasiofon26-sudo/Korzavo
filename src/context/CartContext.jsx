@@ -6,7 +6,7 @@ const STORAGE_KEY = "av_cart_v1";
 
 // Products that were discontinued: quietly drop them from carts saved earlier
 // so a returning visitor can't get stuck checking out a page that no longer exists.
-const REMOVED_PRODUCT_IDS = ["korzix", "grow", "glycoload", "complete-stack"];
+const REMOVED_PRODUCT_IDS = ["korzix", "grow", "glycoload", "complete-stack", "creatine", "performance-stack"];
 
 export function CartProvider({ children }) {
   const [items, setItems] = useState(() => {
