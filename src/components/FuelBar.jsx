@@ -44,7 +44,7 @@ export default function FuelBar({ product, purchaseType, price }) {
             </div>
             <button
               onClick={add}
-              className="shrink-0 px-6 md:px-8 py-3 rounded-full bg-av-gold text-av-deep text-xs md:text-sm uppercase tracking-[0.2em] font-bold hover:brightness-110 transition"
+              className="shrink-0 px-6 md:px-8 py-3 rounded-full bg-av-red text-white cta-glow text-xs md:text-sm uppercase tracking-[0.2em] font-bold hover:brightness-110 transition"
             >
               Add to Cart
             </button>

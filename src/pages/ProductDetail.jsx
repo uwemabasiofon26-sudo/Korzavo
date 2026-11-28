@@ -12,6 +12,8 @@ import { cn } from "@/lib/utils";
 import { researchForIngredient } from "@/lib/ingredientResearch";
 import IngredientStory from "@/components/IngredientStory";
 import StackLanding from "@/components/StackLanding";
+import { BundleSaveBox, ReassuranceRow } from "@/components/BundleSaveBox";
+import { perServing } from "@/lib/pricing";
 import { useSEO } from "@/hooks/useSEO";
 
 // Search results show ~155-160 characters. Trim the product blurb at a word
@@ -161,6 +163,9 @@ export default function ProductDetail() {
                   </>
                 )}
               </div>
+              {perServing(product) && (
+                <p className="mt-2 text-sm text-av-alloy/60">≈ {formatNZD(perServing(product))} per serving</p>
+              )}
             </div>
 
             {/* ADD */}
@@ -171,7 +176,7 @@ export default function ProductDetail() {
             ) : (
               <button
                 onClick={handleAdd}
-                className="w-full md:w-auto inline-flex items-center justify-center gap-2 bg-av-gold text-av-deep px-8 py-4 rounded-full text-sm uppercase tracking-[0.2em] font-bold hover:brightness-110 transition"
+                className="w-full md:w-auto inline-flex items-center justify-center gap-2 bg-av-red text-white cta-glow px-8 py-4 rounded-full text-sm uppercase tracking-[0.2em] font-bold hover:brightness-110 transition"
               >
                 {added ? <><Check className="h-5 w-5" /> Added</> : <>Add to Cart · {formatNZD(price)}</>}
               </button>
@@ -181,6 +186,9 @@ export default function ProductDetail() {
             {product.allergen && (
               <p className="-mt-6 text-sm font-semibold text-av-alloy/80">{product.allergen}</p>
             )}
+
+            <ReassuranceRow />
+            <BundleSaveBox product={product} all={all || []} />
 
             {/* LONG DESCRIPTION (optional extra paragraphs) */}
             {product.long_description?.length > 0 && (

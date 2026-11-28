@@ -64,7 +64,7 @@ export default function Newsletter() {
           <button
             type="submit"
             disabled={loading}
-            className="inline-flex items-center justify-center gap-2 bg-av-gold text-av-deep px-6 py-3 rounded-full text-xs uppercase tracking-[0.2em] font-bold hover:brightness-110 transition shrink-0 disabled:opacity-60"
+            className="inline-flex items-center justify-center gap-2 bg-av-red text-white cta-glow px-6 py-3 rounded-full text-xs uppercase tracking-[0.2em] font-bold hover:brightness-110 transition shrink-0 disabled:opacity-60"
           >
             {loading ? <Loader2 className="h-4 w-4 animate-spin" /> : <>Subscribe <ArrowRight className="h-4 w-4" /></>}
           </button>

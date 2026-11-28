@@ -8,11 +8,11 @@ import { useSEO } from "@/hooks/useSEO";
 const SECTIONS = [
   {
     title: "Shipping & Delivery",
-    body: "We currently ship within New Zealand. Orders are dispatched within 1–2 business days. Standard delivery takes 2–5 business days. Free shipping is offered on orders over $100 NZD. Shipping fees for orders under that threshold are calculated at checkout.",
+    body: "We currently ship within New Zealand. Orders are dispatched within 1–2 business days. Standard delivery takes 2–5 business days. Shipping is free in New Zealand on every order, with no minimum spend. For shipping and delivery enquiries, our shipping partner can be reached at sales@edh.nz.",
   },
   {
     title: "Returns & Refunds",
-    body: "Unopened supplements may be returned within 30 days of delivery for a full refund, excluding return shipping. To initiate a return, email our support team at support@korzavo.com with your order number. Refunds are processed within 5 business days of receiving the returned items.",
+    body: "Unopened supplements may be returned within 30 days of delivery for a full refund, excluding return shipping. To initiate a return, email our support team at info@korzavo.com with your order number. Refunds are processed within 5 business days of receiving the returned items.",
   },
   {
     title: "Privacy Policy",
@@ -68,7 +68,7 @@ export default function Policy() {
       <section className="mx-auto max-w-[1400px] px-5 md:px-10">
         <ScrollReveal>
           <p className="text-[11px] uppercase tracking-[0.3em] text-av-gold mb-3">Policies</p>
-          <h1 className="font-display text-5xl md:text-7xl font-bold tracking-tight text-av-alloy">
+          <h1 className="font-display text-4xl md:text-7xl font-bold tracking-tight text-av-alloy">
             Terms, shipping & policies
           </h1>
         </ScrollReveal>
@@ -81,7 +81,7 @@ export default function Policy() {
           <p className="text-av-alloy/60">
             Questions about these policies?{" "}
             <Link to="/contact" className="text-av-gold underline underline-offset-4 hover:text-av-alloy">Contact us</Link>
-            {" "}— info@korzavo.com for general enquiries, support@korzavo.com for customer service.
+            {" "}— email info@korzavo.com for general enquiries and customer support.
           </p>
         </ScrollReveal>
       </section>

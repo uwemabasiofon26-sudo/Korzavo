@@ -13,7 +13,7 @@ import { useSEO } from "@/hooks/useSEO";
 export default function Stack() {
   useSEO({
     title: "Build Your Stack",
-    description: "Build your own Korzavo stack — pick any products and add them to your cart — or choose a ready-made stack: Performance, Dominance or Alpha 24.",
+    description: "Build your own Korzavo stack — pick any products and add them to your cart — or choose a ready-made stack: the Total Performance Stack or the Night Recovery 3-pack.",
     path: "/stack",
   });
 
@@ -105,7 +105,7 @@ export default function Stack() {
         type="button"
         onClick={addPackedToCart}
         disabled={packedProducts.length === 0}
-        className="inline-flex items-center justify-center gap-2 bg-av-gold text-av-deep px-7 py-3.5 rounded-full text-xs md:text-sm uppercase tracking-[0.2em] font-bold hover:brightness-110 transition disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:brightness-100"
+        className="inline-flex items-center justify-center gap-2 bg-av-red text-white cta-glow px-7 py-3.5 rounded-full text-xs md:text-sm uppercase tracking-[0.2em] font-bold hover:brightness-110 transition disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:brightness-100"
       >
         <ShoppingBag className="h-4 w-4" />
         Add {packedProducts.length > 0 ? `${packedProducts.length} ` : ""}to Cart
@@ -176,7 +176,7 @@ export default function Stack() {
                           <motion.span
                             initial={{ scale: 0 }}
                             animate={{ scale: 1 }}
-                            className="grid place-items-center h-12 w-12 rounded-full bg-av-gold text-av-deep"
+                            className="grid place-items-center h-12 w-12 rounded-full bg-av-red text-white cta-glow"
                           >
                             <Check className="h-6 w-6" />
                           </motion.span>

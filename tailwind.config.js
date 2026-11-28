@@ -44,10 +44,11 @@ module.exports = {
   			input: 'hsl(var(--input))',
   			ring: 'hsl(var(--ring))',
   			av: {
-  				deep: '#0A2426',
-  				teal: '#1D4A4D',
-  				alloy: '#E8E9EA',
-  				gold: '#F0DDBC'
+  				deep: '#050A14',
+  				teal: '#1B4278',
+  				alloy: '#E9EEF6',
+  				gold: '#35D6FF',
+  				red: '#FF2E3A'
   			},
   			chart: {
   				'1': 'hsl(var(--chart-1))',

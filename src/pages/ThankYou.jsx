@@ -26,7 +26,7 @@ export default function ThankYou() {
   return (
     <div className="bg-av-deep pt-36 pb-24 min-h-screen">
       <div className="mx-auto max-w-[1400px] px-5 md:px-10 text-center">
-        <div className="mx-auto grid place-items-center h-16 w-16 rounded-full bg-av-gold text-av-deep mb-6">
+        <div className="mx-auto grid place-items-center h-16 w-16 rounded-full bg-av-red text-white cta-glow mb-6">
           <Check className="h-8 w-8" />
         </div>
         <h1 className="font-display text-4xl md:text-5xl font-bold text-av-alloy">Thank you for your order</h1>
@@ -39,7 +39,7 @@ export default function ThankYou() {
           </p>
         )}
         <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
-          <Link to="/shop" className="inline-flex items-center gap-2 bg-av-gold text-av-deep px-7 py-3.5 rounded-full text-xs uppercase tracking-[0.2em] font-bold hover:brightness-110 transition">
+          <Link to="/shop" className="inline-flex items-center gap-2 bg-av-red text-white cta-glow px-7 py-3.5 rounded-full text-xs uppercase tracking-[0.2em] font-bold hover:brightness-110 transition">
             Continue Shopping
           </Link>
           <Link to="/" className="inline-flex items-center gap-2 border-2 border-av-teal text-av-alloy px-7 py-3.5 rounded-full text-xs uppercase tracking-[0.2em] font-semibold hover:border-av-gold hover:text-av-gold transition">

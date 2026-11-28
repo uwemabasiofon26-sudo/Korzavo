@@ -86,7 +86,7 @@ export default function IngredientStory({ product, onCta }) {
             <button
               type="button"
               onClick={onCta}
-              className="mt-8 inline-flex items-center gap-2 bg-av-gold text-av-deep px-8 py-4 rounded-full text-sm uppercase tracking-[0.2em] font-bold hover:brightness-110 transition"
+              className="mt-8 inline-flex items-center gap-2 bg-av-red text-white cta-glow px-8 py-4 rounded-full text-sm uppercase tracking-[0.2em] font-bold hover:brightness-110 transition"
             >
               {story.closing.cta} <ArrowRight className="h-4 w-4" />
             </button>

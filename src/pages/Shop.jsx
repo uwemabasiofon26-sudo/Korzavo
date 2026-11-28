@@ -16,7 +16,7 @@ const FILTERS = [
 export default function Shop() {
   useSEO({
     title: "Shop Supplements & Performance Nutrition",
-    description: "Shop the full Korzavo range — pre-workout, creatine, daily performance and recovery supplements. Clearly labelled formulas.",
+    description: "Shop the full Korzavo range — pre-workout, vitality, daily performance and recovery supplements. Clearly labelled formulas.",
     path: "/shop",
   });
 
@@ -36,7 +36,7 @@ export default function Shop() {
       <section className="mx-auto max-w-[1400px] px-5 md:px-10 pb-12">
         <ScrollReveal>
           <p className="text-[11px] uppercase tracking-[0.3em] text-av-gold mb-3">The System Range</p>
-          <h1 className="font-display text-5xl md:text-7xl font-bold tracking-tight text-av-alloy">
+          <h1 className="font-display text-4xl md:text-7xl font-bold tracking-tight text-av-alloy">
             Shop
           </h1>
           <p className="mt-4 text-av-alloy/60 max-w-xl">
@@ -52,7 +52,7 @@ export default function Shop() {
               className={cn(
                 "px-5 py-2 rounded-full text-xs uppercase tracking-[0.2em] font-semibold border transition-all",
                 active === f.key
-                  ? "bg-av-gold text-av-deep border-av-gold"
+                  ? "bg-av-red text-white cta-glow border-av-gold"
                   : "border-av-teal text-av-alloy/70 hover:border-av-gold hover:text-av-gold"
               )}
             >

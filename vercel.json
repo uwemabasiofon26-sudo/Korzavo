@@ -75,6 +75,16 @@
       "permanent": true
     },
     {
+      "source": "/product/creatine",
+      "destination": "/product/explovex",
+      "permanent": true
+    },
+    {
+      "source": "/product/performance-stack",
+      "destination": "/product/total-performance-stack",
+      "permanent": true
+    },
+    {
       "source": "/product/complete-stack",
       "destination": "/stack",
       "permanent": true
