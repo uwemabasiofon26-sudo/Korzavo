@@ -67,7 +67,7 @@ export const PRODUCTS = [
     category: "supplement",
     image: explovexBottle,
     supplement_facts_image: explovexFacts,
-    price: 69.99,
+    price: 79.00,
     benefits: [
       "Maximum pump & performance",
       "Supports nitric oxide production and blood flow",
